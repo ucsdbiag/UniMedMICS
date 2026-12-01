@@ -1,0 +1,222 @@
+{
+    "BTCV": {
+        "path": "/playpen-raid1/soumitri/autoprompt3dmedseg/datasets_npz/BTCV",
+        "modality": "CT",
+        "classes": {
+            "1": "spleen",
+            "2": "right kidney",
+            "3": "left kidney",
+            "4": "gallbladder",
+            "5": "esophagus",
+            "6": "liver",
+            "7": "stomach",
+            "8": "aorta",
+            "9": "inferior vena cava",
+            "10": "portal vein and splenic vein",
+            "11": "pancreas",
+            "12": "right adrenal gland",
+            "13": "left adrenal gland"
+        },
+        "prompt_templates": [
+            "{}",
+            "Abdominal CT showing {}",
+            "CT imaging of the {} in the abdomen",
+            "Abdominal CT showing the {}",
+            "{} observed in abdominal CT scans",
+            "CT scan of the {} in the abdominal region",
+            "Visualization of the {} in abdominal CT imaging",
+            "Abdominal CT revealing the {} anatomy"
+        ]
+    },
+    "CHAOS_CT_Liver": {
+        "path": "/playpen-raid1/soumitri/autoprompt3dmedseg/datasets_npz/CHAOS_CT_Liver",
+        "modality": "CT",
+        "classes": {
+            "1": "liver"
+        },
+        "prompt_templates": [
+            "{}",
+            "Abdominal CT showing {}",
+            "Contrast injected CT imaging of the {} in the abdomen",
+            "Abdominal CT scan showing the {}",
+            "{} observed in contrast injected abdominal CT scans",
+            "Contrast injected CT scan of the {} in the abdominal region",
+            "Visualization of the {} in contrast injected abdominal CT imaging",
+            "Abdominal CT revealing the {} anatomy"
+        ]
+    },
+    "MOGaMBO": {
+        "path": "/playpen-raid1/soumitri/autoprompt3dmedseg/datasets_npz/MOGaMBO",
+        "modality": "MRI",
+        "classes": {
+            "1": "urinary bladder",
+            "2": "rectum",
+            "3": "sigmoid colon",
+            "4": "femoral heads"
+        },
+        "prompt_templates": [
+            "{}",
+            "Pelvic MRI showing {}",
+            "MRI imaging of the {} in the pelvis",
+            "Pelvic MRI showing the {} anatomy",
+            "{} observed in pelvic MRI scans",
+            "MRI scan of the {} in the pelvic region",
+            "Visualization of the {} in pelvic magnetic resonance imaging",
+            "Pelvic MRI revealing the {} anatomy"
+        ]
+    },
+    "CHAOS_T1": {
+        "path": "/playpen-raid1/soumitri/autoprompt3dmedseg/datasets_npz/CHAOS_T1",
+        "modality": "MRI",
+        "classes": {
+            "1": "liver",
+            "2": "right kidney",
+            "3": "left kidney",
+            "4": "spleen"
+        },
+        "prompt_templates": [
+            "{}",
+            "Abdominal magnetic resonance T1 imaging showing {}",
+            "MRI imaging of the {} in the abdomen",
+            "Abdominal MRI T1 showing the {} anatomy",
+            "{} observed in abdominal MRI T1 scans",
+            "MRI T1 scan of the {} in the abdominal region",
+            "Visualization of the {} in abdominal MRI T1 imaging",
+            "Abdominal MRI T1 revealing the {} anatomy"
+        ]
+    },
+    "CHAOS_T2": {
+        "path": "/playpen-raid1/soumitri/autoprompt3dmedseg/datasets_npz/CHAOS_T2",
+        "modality": "MRI",
+        "classes": {
+            "1": "liver",
+            "2": "right kidney",
+            "3": "left kidney",
+            "4": "spleen"
+        },
+        "prompt_templates": [
+            "{}",
+            "Abdominal magnetic resonance T2 imaging showing {}",
+            "MRI imaging of the {} in the abdomen",
+            "Abdominal MRI T2 showing the {} anatomy",
+            "{} observed in abdominal MRI T2 scans",
+            "MRI T2 scan of the {} in the abdominal region",
+            "Visualization of the {} in abdominal MRI T2 imaging",
+            "Abdominal MRI T2 revealing the {} anatomy"
+        ]
+    },
+    "MSD_Spleen": {
+        "path": "/playpen-raid1/soumitri/autoprompt3dmedseg/datasets_npz/MSD_Spleen",
+        "modality": "CT",
+        "classes": {
+            "1": "spleen"
+        },
+        "prompt_templates": [
+            "{}",
+            "Abdominal CT showing {}",
+            "CT imaging of the {} in the abdomen",
+            "Abdominal CT showing the {} anatomy",
+            "{} observed in abdominal CT scans",
+            "CT scan of the {} in the abdominal region",
+            "Visualization of the {} in abdominal CT imaging",
+            "Abdominal CT revealing the {} anatomy"
+        ]
+    },
+    "MSD_LeftAtrium": {
+        "path": "/playpen-raid1/soumitri/autoprompt3dmedseg/datasets_npz/MSD_LeftAtrium",
+        "modality": "MRI",
+        "classes": {
+            "1": "left atrium"
+        },
+        "prompt_templates": [
+            "{}",
+            "Cardiac MRI showing {}",
+            "Thoracic MRI showing {}",
+            "Structural evaluation of the {} in the thoracic region",
+            "{} observed in cardiac magnetic resonance imaging",
+            "{} endocardial borders identified in chest MR acquisitions",
+            "{} chamber visualization in chest MR studies"
+        ]
+    },
+    "CT_Aorta": {
+        "path": "/playpen-raid1/soumitri/autoprompt3dmedseg/datasets_npz/CT_Aorta",
+        "modality": "CTA",
+        "classes": {
+            "1": "aortic vessel trees"
+        },
+        "prompt_templates": [
+            "{}",
+            "{} in whole-body CTA",
+            "CTA imaging of the {} throughout the body",
+            "Whole-body CTA showing the {} structures",
+            "{} observed in whole-body CTA scans",
+            "Visualization of the {} in CTA of the entire body",
+            "CTA scan revealing the {} in the whole body",
+            "{} assessment using whole-body CTA",
+            "Presence of the {} detected in whole-body CTA imaging",
+            "{} anatomy shown in whole-body CTA"
+        ]
+    },
+    "AMOS_CT": {
+        "path": "/playpen-raid1/soumitri/autoprompt3dmedseg/datasets_npz/AMOS_CT",
+        "modality": "CT",
+        "classes": {
+            "1": "spleen",
+            "2": "right kidney",
+            "3": "left kidney",
+            "4": "gallbladder",
+            "5": "esophagus",
+            "6": "liver",
+            "7": "stomach",
+            "8": "aorta",
+            "9": "inferior vena cava",
+            "10": "pancreas",
+            "11": "right adrenal gland",
+            "12": "left adrenal gland",
+            "13": "duodenum",
+            "14": "bladder",
+            "15": "prostate/uterus"
+        },
+        "prompt_templates": [
+            "{}",
+            "Abdominal CT showing {}",
+            "CT imaging of the {} in the abdomen",
+            "Abdominal CT showing the {} anatomy",
+            "{} observed in abdominal CT scans",
+            "CT scan of the {} in the abdominal region",
+            "Visualization of the {} in abdominal CT imaging",
+            "Abdominal CT revealing the {} anatomy"
+        ]
+    },
+    "AMOS_MR": {
+        "path": "/playpen-raid1/soumitri/autoprompt3dmedseg/datasets_npz/AMOS_MR",
+        "modality": "MRI",
+        "classes": {
+            "1": "spleen",
+            "2": "right kidney",
+            "3": "left kidney",
+            "4": "gallbladder",
+            "5": "esophagus",
+            "6": "liver",
+            "7": "stomach",
+            "8": "aorta",
+            "9": "inferior vena cava",
+            "10": "pancreas",
+            "11": "right adrenal gland",
+            "12": "left adrenal gland",
+            "13": "duodenum",
+            "14": "bladder",
+            "15": "prostate/uterus"
+        },
+        "prompt_templates": [
+            "{}",
+            "Abdominal MRI showing {}", 
+            "Magnetic resonance imaging of the {} in the abdomen",
+            "Abdominal MRI showing the {} anatomy",
+            "{} observed in abdominal MRI scans",
+            "MRI scan of the {} in the abdominal region",
+            "Visualization of the {} in abdominal magnetic resonance imaging",
+            "Abdominal MR revealing the {} anatomy"
+        ]
+    }
+}

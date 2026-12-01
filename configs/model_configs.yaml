@@ -1,0 +1,30 @@
+BiomedParseV2:
+  src_path: /playpen-raid1/soumitri/autoprompt3dmedseg/BiomedParseV2
+  ckpt_path: /playpen-raid1/soumitri/autoprompt3dmedseg/BiomedParseV2/model_weights/biomedparse_v2.ckpt
+  hyperparameters:
+    foreground_threshold: 0.7
+    background_threshold: 0.4
+    negative_point_upper_prob_threshold: 0.5
+    bbox_min_dim: 64
+    bbox_max_dim: 256
+    num_pos_points: 5
+    num_neg_points: 5
+    point_sampling_method: "fps, kmeans, voronoi"
+unigradICON:
+  src_path:
+  ckpt_path:
+  hyperparameters:
+    num_support: 
+    io_steps:
+    fusion_method:
+multigradICON:
+  src_path:
+  ckpt_path:
+  hyperparameters:
+    num_support: 
+    io_steps:
+    fusion_method:
+nnInteractive:
+  src_path: /playpen-raid1/soumitri/autoprompt3dmedseg/nnInteractive
+  ckpt_path: /playpen-raid1/soumitri/autoprompt3dmedseg/nnInteractive/nnInteractive/inference/cvpr2025_challenge_baseline/ckpt/nnInteractive_v1.0
+  inputs: "bbox, positive_points, negative_points, initial_seg"
