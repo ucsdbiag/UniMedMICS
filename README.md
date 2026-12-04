@@ -4,6 +4,8 @@
 
 ### **WACV 2027**
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.01001-b31b1b.svg)](https://arxiv.org/abs/2612.01001)
+
 [Soumitri Chattopadhyay](https://soumitri2001.github.io) · [Yinzhu Jin](https://yinzhu-jin.github.io/) · [Basar Demir](https://basardemir.com) · [Marc Niethammer](https://scholar.google.com/citations?hl=en&user=KqtBi6MAAAAJ&view_op=list_works&sortby=pubdate)
 
 [UCSD Biomedical Image Analysis Group](https://cseweb.ucsd.edu/~mniethammer/)
